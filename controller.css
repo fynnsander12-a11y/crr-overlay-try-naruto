@@ -1,0 +1,305 @@
+
+/* =================================
+   PS5 NARUTO DUALSENSE CONTROLLER
+================================= */
+
+.controller.ds4 {
+    position: relative;
+    width: 806px;
+    height: 600px;
+    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center;
+    background-size: 100% 100%;
+}
+
+/* DISCONNECTED */
+
+.ds4.disconnected {
+    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center;
+    background-size: 100% 100%;
+    filter: grayscale(1);
+}
+
+.ds4.disconnected div {
+    display: none;
+}
+
+/* TRIGGERS L2 / R2 */
+
+.ds4 .triggers {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.ds4 .trigger {
+    position: absolute;
+    width: 95px;
+    height: 83px;
+    opacity: 0;
+    border-radius: 35px;
+}
+
+.ds4 .trigger.left {
+    left: 108px;
+    top: 8px;
+}
+
+.ds4 .trigger.right {
+    right: 108px;
+    top: 8px;
+}
+
+.ds4 .trigger.pressed {
+    opacity: 1;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 0 15px white;
+}
+
+/* BUMPERS L1 / R1 */
+
+.ds4 .bumpers {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.ds4 .bumper {
+    position: absolute;
+    width: 105px;
+    height: 30px;
+    opacity: 0;
+    border-radius: 15px;
+}
+
+.ds4 .bumper.left {
+    left: 105px;
+    top: 88px;
+}
+
+.ds4 .bumper.right {
+    right: 105px;
+    top: 88px;
+}
+
+.ds4 .bumper.pressed {
+    opacity: 1;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 0 12px white;
+}
+
+/* TOUCHPAD */
+
+.ds4 .touchpad {
+    position: absolute;
+    left: 238px;
+    top: 95px;
+    width: 330px;
+    height: 165px;
+}
+
+.ds4 .touchpad.pressed {
+    background: rgba(255,255,255,0.4);
+    border-radius: 35px;
+    box-shadow: 0 0 18px white;
+}
+
+/* PS BUTTON */
+
+.ds4 .meta {
+    position: absolute;
+    left: 372px;
+    top: 295px;
+    width: 55px;
+    height: 55px;
+}
+
+.ds4 .meta.pressed {
+    background: rgba(255,255,255,0.9);
+    border-radius: 50%;
+    box-shadow: 0 0 15px white;
+}
+
+/* SHARE / OPTIONS */
+
+.ds4 .arrows {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.ds4 .back,
+.ds4 .start {
+    position: absolute;
+    width: 24px;
+    height: 38px;
+    opacity: 0;
+    border-radius: 10px;
+}
+
+.ds4 .back {
+    left: 201px;
+    top: 125px;
+}
+
+.ds4 .start {
+    right: 201px;
+    top: 125px;
+}
+
+.ds4 .back.pressed,
+.ds4 .start.pressed {
+    opacity: 1;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 0 12px white;
+}
+
+/* ACTION BUTTONS */
+
+.ds4 .abxy {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.ds4 .button {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: transparent;
+}
+
+/* WHITE WHEN PRESSED */
+
+.ds4 .button.pressed {
+    background: rgba(255,255,255,0.92);
+    box-shadow: 0 0 15px white;
+}
+
+/* CROSS */
+
+.ds4 .a {
+    left: 612px;
+    top: 258px;
+}
+
+/* CIRCLE */
+
+.ds4 .b {
+    left: 669px;
+    top: 202px;
+}
+
+/* SQUARE */
+
+.ds4 .x {
+    left: 556px;
+    top: 202px;
+}
+
+/* TRIANGLE */
+
+.ds4 .y {
+    left: 612px;
+    top: 146px;
+}
+
+/* ANALOG STICKS */
+
+.ds4 .sticks {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.ds4 .stick {
+    position: absolute;
+    width: 94px;
+    height: 94px;
+    border-radius: 50%;
+    background: transparent;
+}
+
+.ds4 .stick.left {
+    left: 225px;
+    top: 287px;
+}
+
+.ds4 .stick.right {
+    left: 477px;
+    top: 287px;
+}
+
+.ds4 .stick.pressed {
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 0 18px white;
+}
+
+/* D-PAD */
+
+.ds4 .dpad {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    left: 92px;
+    top: 166px;
+}
+
+.ds4 .face {
+    position: absolute;
+    background: transparent;
+}
+
+.ds4 .face.up,
+.ds4 .face.down {
+    width: 32px;
+    height: 48px;
+}
+
+.ds4 .face.left,
+.ds4 .face.right {
+    width: 48px;
+    height: 32px;
+}
+
+.ds4 .face.up {
+    left: 46px;
+    top: 0;
+}
+
+.ds4 .face.down {
+    left: 46px;
+    bottom: 0;
+}
+
+.ds4 .face.left {
+    left: 0;
+    top: 46px;
+}
+
+.ds4 .face.right {
+    right: 0;
+    top: 46px;
+}
+
+.ds4 .face.pressed {
+    background: rgba(255,255,255,0.92);
+    border-radius: 9px;
+    box-shadow: 0 0 12px white;
+}
+
+/* HALF MODE */
+
+.ds4.half {
+    margin-top: -300px;
+}
