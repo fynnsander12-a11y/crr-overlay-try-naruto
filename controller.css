@@ -1,39 +1,42 @@
+/* =========================================
+   NARUTO PS5 DUALSENSE CONTROLLER
+   900 x 720
+========================================= */
 
-/* =================================
-   PS5 NARUTO DUALSENSE CONTROLLER
-================================= */
-
-.controller.ds4 {
+.controller.custom {
     position: relative;
-    width: 806px;
-    height: 600px;
-    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center;
+    width: 900px;
+    height: 720px;
+    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center center;
     background-size: 100% 100%;
 }
 
 /* DISCONNECTED */
-
-.ds4.disconnected {
-    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center;
+.custom.disconnected {
+    background: url("https://i.imgur.com/6me8RDZ.png") no-repeat center center;
     background-size: 100% 100%;
     filter: grayscale(1);
 }
 
-.ds4.disconnected div {
+.custom.disconnected div {
     display: none;
 }
 
-/* TRIGGERS L2 / R2 */
-
-.ds4 .triggers {
+/* TRIGGERS */
+.custom .triggers,
+.custom .bumpers,
+.custom .arrows,
+.custom .abxy,
+.custom .sticks,
+.custom .dpad {
     position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
+    inset: 0;
+    width: 900px;
+    height: 720px;
 }
 
-.ds4 .trigger {
+/* L2 / R2 */
+.custom .trigger {
     position: absolute;
     width: 95px;
     height: 83px;
@@ -41,33 +44,24 @@
     border-radius: 35px;
 }
 
-.ds4 .trigger.left {
+.custom .trigger.left {
     left: 108px;
     top: 8px;
 }
 
-.ds4 .trigger.right {
+.custom .trigger.right {
     right: 108px;
     top: 8px;
 }
 
-.ds4 .trigger.pressed {
+.custom .trigger.pressed {
     opacity: 1;
-    background: rgba(255,255,255,0.9);
-    box-shadow: 0 0 15px white;
+    background: rgba(255,255,255,.9);
+    box-shadow: 0 0 18px white;
 }
 
-/* BUMPERS L1 / R1 */
-
-.ds4 .bumpers {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-}
-
-.ds4 .bumper {
+/* L1 / R1 */
+.custom .bumper {
     position: absolute;
     width: 105px;
     height: 30px;
@@ -75,66 +69,55 @@
     border-radius: 15px;
 }
 
-.ds4 .bumper.left {
+.custom .bumper.left {
     left: 105px;
     top: 88px;
 }
 
-.ds4 .bumper.right {
+.custom .bumper.right {
     right: 105px;
     top: 88px;
 }
 
-.ds4 .bumper.pressed {
+.custom .bumper.pressed {
     opacity: 1;
-    background: rgba(255,255,255,0.9);
-    box-shadow: 0 0 12px white;
+    background: rgba(255,255,255,.9);
+    box-shadow: 0 0 15px white;
 }
 
 /* TOUCHPAD */
-
-.ds4 .touchpad {
+.custom .touchpad {
     position: absolute;
-    left: 238px;
-    top: 95px;
+    left: 285px;
+    top: 190px;
     width: 330px;
     height: 165px;
 }
 
-.ds4 .touchpad.pressed {
-    background: rgba(255,255,255,0.4);
+.custom .touchpad.pressed {
+    background: rgba(255,255,255,.4);
     border-radius: 35px;
     box-shadow: 0 0 18px white;
 }
 
 /* PS BUTTON */
-
-.ds4 .meta {
+.custom .meta {
     position: absolute;
-    left: 372px;
-    top: 295px;
+    left: 422px;
+    top: 355px;
     width: 55px;
     height: 55px;
 }
 
-.ds4 .meta.pressed {
-    background: rgba(255,255,255,0.9);
+.custom .meta.pressed {
+    background: rgba(255,255,255,.9);
     border-radius: 50%;
     box-shadow: 0 0 15px white;
 }
 
 /* SHARE / OPTIONS */
-
-.ds4 .arrows {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-}
-
-.ds4 .back,
-.ds4 .start {
+.custom .back,
+.custom .start {
     position: absolute;
     width: 24px;
     height: 38px;
@@ -142,34 +125,25 @@
     border-radius: 10px;
 }
 
-.ds4 .back {
+.custom .back {
     left: 201px;
-    top: 125px;
+    top: 215px;
 }
 
-.ds4 .start {
+.custom .start {
     right: 201px;
-    top: 125px;
+    top: 215px;
 }
 
-.ds4 .back.pressed,
-.ds4 .start.pressed {
+.custom .back.pressed,
+.custom .start.pressed {
     opacity: 1;
-    background: rgba(255,255,255,0.9);
+    background: rgba(255,255,255,.9);
     box-shadow: 0 0 12px white;
 }
 
 /* ACTION BUTTONS */
-
-.ds4 .abxy {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-}
-
-.ds4 .button {
+.custom .button {
     position: absolute;
     width: 50px;
     height: 50px;
@@ -178,51 +152,37 @@
 }
 
 /* WHITE WHEN PRESSED */
-
-.ds4 .button.pressed {
-    background: rgba(255,255,255,0.92);
-    box-shadow: 0 0 15px white;
+.custom .button.pressed {
+    background: rgba(255,255,255,.95);
+    box-shadow: 0 0 18px white;
 }
 
 /* CROSS */
-
-.ds4 .a {
+.custom .a {
     left: 612px;
-    top: 258px;
+    top: 438px;
 }
 
 /* CIRCLE */
-
-.ds4 .b {
+.custom .b {
     left: 669px;
-    top: 202px;
+    top: 382px;
 }
 
 /* SQUARE */
-
-.ds4 .x {
+.custom .x {
     left: 556px;
-    top: 202px;
+    top: 382px;
 }
 
 /* TRIANGLE */
-
-.ds4 .y {
+.custom .y {
     left: 612px;
-    top: 146px;
+    top: 326px;
 }
 
 /* ANALOG STICKS */
-
-.ds4 .sticks {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-}
-
-.ds4 .stick {
+.custom .stick {
     position: absolute;
     width: 94px;
     height: 94px;
@@ -230,92 +190,75 @@
     background: transparent;
 }
 
-.ds4 .stick.left {
+.custom .stick.left {
     left: 225px;
-    top: 287px;
+    top: 467px;
 }
 
-.ds4 .stick.right {
+.custom .stick.right {
     left: 477px;
-    top: 287px;
+    top: 467px;
 }
 
-.ds4 .stick.pressed {
-    background: rgba(255,255,255,0.9);
+.custom .stick.pressed {
+    background: rgba(255,255,255,.9);
     box-shadow: 0 0 18px white;
 }
 
 /* D-PAD */
-
-.ds4 .dpad {
+.custom .dpad {
     position: absolute;
     width: 125px;
     height: 125px;
     left: 92px;
-    top: 166px;
+    top: 346px;
 }
 
-.ds4 .face {
+.custom .face {
     position: absolute;
     background: transparent;
 }
 
-.ds4 .face.up,
-.ds4 .face.down {
+.custom .face.up,
+.custom .face.down {
     width: 32px;
     height: 48px;
 }
 
-.ds4 .face.left,
-.ds4 .face.right {
+.custom .face.left,
+.custom .face.right {
     width: 48px;
     height: 32px;
 }
 
-.ds4 .face.up {
+.custom .face.up {
     left: 46px;
     top: 0;
 }
 
-.ds4 .face.down {
+.custom .face.down {
     left: 46px;
     bottom: 0;
 }
 
-.ds4 .face.left {
+.custom .face.left {
     left: 0;
     top: 46px;
 }
 
-.ds4 .face.right {
+.custom .face.right {
     right: 0;
     top: 46px;
 }
 
-.ds4 .face.pressed {
-    background: rgba(255,255,255,0.92);
+.custom .face.pressed {
+    background: rgba(255,255,255,.95);
     border-radius: 9px;
-    box-shadow: 0 0 12px white;
-}
-
-/* HALF MODE */
-
-.ds4.half {
-    margin-top: -300px;
-}
-/* FIX CONTROLLER POSITION */
-.controller.ds4 {
-    margin: 0 auto !important;
-    margin-top: 0 !important;
-    position: relative;
-}
-
-/* REMOVE HALF OFFSET */
-.ds4.half {
-    margin-top: 0 !important;
+    box-shadow: 0 0 15px white;
 }
 
 /* TRANSPARENT BACKGROUND */
-html, body {
+html,
+body {
     background: transparent !important;
 }
