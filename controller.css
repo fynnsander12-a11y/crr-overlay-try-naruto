@@ -303,3 +303,19 @@
 .ds4.half {
     margin-top: -300px;
 }
+/* FIX CONTROLLER POSITION */
+.controller.ds4 {
+    margin: 0 auto !important;
+    margin-top: 0 !important;
+    position: relative;
+}
+
+/* REMOVE HALF OFFSET */
+.ds4.half {
+    margin-top: 0 !important;
+}
+
+/* TRANSPARENT BACKGROUND */
+html, body {
+    background: transparent !important;
+}
